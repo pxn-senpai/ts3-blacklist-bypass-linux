@@ -30,6 +30,19 @@ sudo ./install.sh
 
 اسکریپت نصب روی Debian/Ubuntu در صورت نبود Tkinter آن را با `python3-tk` نصب می‌کند. روی توزیع‌های دیگر، بسته Tkinter را خودتان نصب کنید (مثلاً `python3-tkinter` در Fedora).
 
+### Arch Linux / Omarchy
+
+```bash
+sudo pacman -S --needed tk
+sudo ./install.sh
+```
+
+اگر پنجره رمز مدیر (`pkexec`) کار نکرد، این دستور را در ترمینال اجرا کنید:
+
+```bash
+sudo ts3-bypass-gui --apply --user "$USER"
+```
+
 ## اجرا
 
 - از منوی برنامه‌ها: **TS3 Blacklist Bypass**

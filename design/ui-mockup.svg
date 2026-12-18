@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="690" viewBox="0 0 720 690" role="img" aria-label="TS3 Blacklist Bypass - UI design sample">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080d1a"/><stop offset="1" stop-color="#101c32"/></linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0c1526"/></linearGradient>
+</defs>
+<rect width="720" height="690" fill="url(#bg)"/>
+<rect x="58" y="64" width="620" height="600" rx="22" fill="#020610" opacity="0.55"/>
+<rect x="50" y="42" width="620" height="600" rx="16" fill="url(#win)" stroke="#334155" stroke-width="1"/>
+<path d="M66 42 H654 A16 16 0 0 1 670 58 V78 H50 V58 A16 16 0 0 1 66 42 Z" fill="#0b1220"/>
+<line x1="50" y1="78" x2="670" y2="78" stroke="#1e293b" stroke-width="1"/>
+<circle cx="72" cy="60" r="6" fill="#f87171"/>
+<circle cx="92" cy="60" r="6" fill="#fbbf24"/>
+<circle cx="112" cy="60" r="6" fill="#34d399"/>
+<text x="360" y="60" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">TS3 Blacklist Bypass</text>
+<rect x="74" y="98" width="48" height="48" rx="12" fill="#14b8a6"/>
+<polygon points="103,106 88,125 96,125 92,138 108,119 100,119" fill="#ffffff"/>
+<text x="136" y="112" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="bold" fill="#f8fafc">TS3 Blacklist Bypass</text>
+<text x="136" y="134" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Fix TeamSpeak 3 blacklist errors and clear its cache in one click.</text>
+<rect x="74" y="164" width="572" height="93" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+<circle cx="90" cy="186" r="5" fill="#34d399"/>
+<text x="114" y="186" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="13.3" font-weight="bold" fill="#f8fafc">Hosts entries</text>
+<text x="630" y="186" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#34d399">Active</text>
+<circle cx="90" cy="212" r="5" fill="#475569"/>
+<text x="114" y="212" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="13.3" font-weight="bold" fill="#f8fafc">TeamSpeak 3 cache</text>
+<text x="630" y="212" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#94a3b8">Empty</text>
+<text x="90" y="239" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="10.7" fill="#94a3b8">Cache folder: ~/.ts3client/cache</text>
+<rect x="74" y="275" width="572" height="52" rx="10" fill="#14b8a6"/>
+<text x="360" y="301" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Enable Bypass</text>
+<rect x="74" y="335" width="572" height="36" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+<text x="360" y="353" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="13.3" fill="#cbd5e1">Remove Bypass Entries</text>
+<rect x="74" y="387" width="572" height="215" rx="10" fill="#0b1220" stroke="#334155" stroke-width="1"/>
+<text x="90" y="406" dominant-baseline="central" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#cbd5e1" xml:space="preserve">20:41:02  Ready. Press Enable Bypass to start.</text>
+<text x="90" y="427" dominant-baseline="central" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#cbd5e1" xml:space="preserve">20:41:06  Requesting admin access...</text>
+<text x="90" y="448" dominant-baseline="central" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#94a3b8" xml:space="preserve">20:41:09  Backup saved: /etc/hosts.bak</text>
+<text x="90" y="469" dominant-baseline="central" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#34d399" xml:space="preserve">20:41:09  Added 2 bypass entries to /etc/hosts.</text>
+<text x="90" y="490" dominant-baseline="central" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#34d399" xml:space="preserve">20:41:09  Cache cleared: /home/user/.ts3client/cache (12 files).</text>
+<text x="90" y="511" dominant-baseline="central" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#5eead4" xml:space="preserve">20:41:09  Done. Restart TeamSpeak 3 to connect.</text>
+<text x="74" y="619" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="10.7" fill="#64748b">Version 1.0.0</text>
+<text x="646" y="619" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="10.7" fill="#64748b">The system asks for your admin password.</text>
+<text x="360" y="666" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">TS3 Blacklist Bypass  ·  UI design sample  ·  620 × 600</text>
+</svg>

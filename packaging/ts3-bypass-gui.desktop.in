@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=TS3 Blacklist Bypass
+Name[fa]=بای‌پس بلاک‌لیست TeamSpeak 3
+Comment=Fix TeamSpeak 3 blacklist errors and clear its cache in one click
+Comment[fa]=رفع خطای بلاک‌لیست TeamSpeak 3 و پاک کردن کش با یک کلیک
+Exec=@EXEC@
+TryExec=@EXEC@
+Icon=ts3-bypass-gui
+Terminal=false
+Categories=Network;Utility;
+Keywords=TeamSpeak;TS3;blacklist;hosts;cache;
+StartupNotify=true
